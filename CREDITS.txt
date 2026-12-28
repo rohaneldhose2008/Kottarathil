@@ -5,3 +5,6 @@ dr-*.jpg, logo | Kottarathil Ayurvedic's own website (client's material)
 backwater-houseboat.jpg | Jayanth Muppaneni | https://unsplash.com/photos/qS3rD_eYfJY | Unsplash License
 backwater-aerial.jpg | Swastik Arora | https://unsplash.com/photos/h-PHS1XHC0I | Unsplash License
 dr-*-tall.jpg | portraits from Kottarathil Ayurvedic's own Our Team page (client material)
+ayurveda-setup.jpg | from Kottarathil Ayurvedic's own website (client material)
+kattanam-s2.jpg | Sentinel-2 cloudless 2016 by EOX IT Services GmbH (https://s2maps.eu) | CC BY 4.0 | contains modified Copernicus Sentinel data 2016
+kattanam-dem.png | Mapzen Terrarium elevation tiles via AWS Open Data (https://registry.opendata.aws/terrain-tiles/) | attribution per terrain-tiles sources
