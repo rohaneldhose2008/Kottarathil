@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kottarathil Ayurvedic: where does it hurt?</title>
+<meta name="claude:search" content="Concept homepage for an Ayurvedic retreat centre in Kerala with a 3D human body. Visitors imagine the figure is them and touch where it hurts; a card opens with how that pain is treated there, the doctor, and a WhatsApp booking button. Warm cream, crimson and saffron design with one large serif heading; a body map or symptom picker landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#fff;--card:#fff;--ink:#2b120d;--soft:#6e5a52;
+--red:#9e1219;--saf:#e9642a;--line:#eee3d6;--btn:#9e1219}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;
+background:#fff}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:.98;margin:0;letter-spacing:-.01em}
+main{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);padding:clamp(14px,2.6vh,28px) clamp(18px,3vw,48px)}
+.logo{align-self:flex-start;display:block;line-height:0}
+.logo img{height:clamp(70px,13vh,124px);width:auto;filter:drop-shadow(0 6px 14px rgba(120,30,10,.12))}
+.left{display:flex;flex-direction:column;gap:clamp(14px,2.4vh,24px)}
+h1{font-size:clamp(46px,min(6.2vw,11vh),118px);color:var(--red);margin-top:clamp(4px,2vh,24px)}
+h1 i{font-style:italic;color:var(--saf);display:block}
+.who{display:inline-flex;align-self:flex-start;padding:4px;border-radius:999px;background:color-mix(in srgb,var(--card) 80%,transparent);border:1px solid var(--line)}
+.who button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:transparent;color:var(--soft);font:600 14px Outfit,sans-serif;cursor:pointer}
+.who button[aria-pressed=true]{background:var(--btn);color:#fff}
+.stage{position:relative;min-height:70svh;touch-action:pan-y;cursor:pointer}
+.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.load{position:absolute;inset:0;display:grid;place-items:center;font-weight:600;color:var(--soft);transition:opacity .6s;pointer-events:none}
+.load.done{opacity:0}
+.ripple{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,190,120,.85),rgba(233,100,42,.35) 45%,transparent 70%);animation:rip .9s ease-out forwards}
+@keyframes rip{from{transform:scale(.3);opacity:1}to{transform:scale(1.6);opacity:0}}
+.card{position:fixed;z-index:10;left:clamp(12px,3vw,48px);right:clamp(12px,3vw,48px);bottom:clamp(12px,2.4vh,28px);max-height:calc(100svh - 24px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 18px;font-size:14px;line-height:1.5;box-shadow:0 30px 60px -30px rgba(60,15,8,.55);transform:translateY(24px);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.card.on{transform:none;opacity:1;pointer-events:auto}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--soft);font:400 26px/1 Outfit,sans-serif;cursor:pointer}
+.card .k{font-size:12px;font-weight:700;color:var(--saf);margin:0 0 2px}
+.card h2{font-size:clamp(24px,2.3vw,32px);color:var(--red);padding-right:40px}
+.cond{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.cond span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--saf) 14%,transparent)}
+.how{border-left:3px solid var(--saf);padding:0 0 0 12px;margin:0 0 12px}
+.how p{margin:0}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px}
+.doc{display:flex;align-items:center;gap:12px}
+.doc img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--line)}
+.doc b{display:block;font-size:14px;line-height:1.2}.doc small{font-size:12px;color:var(--soft);line-height:1.2;display:block}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 18px;border-radius:999px;background:var(--btn);color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 10px 24px -12px rgba(158,18,25,.7)}
+.wa svg{width:19px;height:19px;flex:none}
+button:focus-visible,.wa:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+@media(min-width:600px){
+ main{height:100svh;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-rows:minmax(0,1fr);column-gap:clamp(24px,3vw,56px)}
+ .left{grid-column:1;grid-row:1;min-height:0}
+ .stage{grid-column:2;grid-row:1;min-height:0}
+ .card{right:auto;width:min(440px,42vw);bottom:clamp(14px,3vh,32px)}
+ .has .left h1{font-size:clamp(32px,min(4vw,6.5vh),64px)}
+ .has .who{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<main id="main">
+  <div class="left">
+    <a class="logo" href="#"><img src="img/logo.png" alt="Kottarathil Ayurvedic Retreat Centre"></a>
+    <h1>Imagine this is you. <i>Show us where it hurts.</i></h1>
+    <div class="who" role="group" aria-label="Choose a figure">
+      <button data-who="m" aria-pressed="true">Man</button>
+      <button data-who="f" aria-pressed="false">Woman</button>
+    </div>
+  </div>
+  <div class="stage" id="stage"><div class="load" id="load">Preparing the 3D view…</div></div>
+</main>
+<section class="card" id="card" aria-live="polite"></section>
+
+<script type="module">
+import * as THREE from 'three';
+import { FBXLoader } from 'three/addons/loaders/FBXLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const D={
+ ramla:{n:'Dr. Ramla K',s:'Dr. Ramla',r:'BAMS, MD · Chief Consultant, Ayurveda & Panchakarma',i:'img/dr-ramla.jpg'},
+ theertha:{n:'Dr. Theertha Bhaskaran',s:'Dr. Theertha',r:'BAMS · Ayurveda Physician',i:'img/dr-theertha.jpg'},
+ sreejith:{n:'Dr. Sreejith R',s:'Dr. Sreejith',r:'BNYS · Naturopathy & Clinical Yoga',i:'img/dr-sreejith.jpg'}
+};
+const A={
+ head:{l:'Head',t:'Headaches, migraine and sinus trouble',c:['Migraine','Sinusitis','Nasal block & DNS','Mental stress'],h:'We begin with Naadi Pariksha, the pulse diagnosis, to read the balance of Vata, Pitta and Kapha. Your doctor then plans natural therapies to clear congestion and ease the stress and strain behind the pain.',d:'theertha'},
+ neck:{l:'Neck',t:'A stiff, aching neck',c:['Cervical spondylitis','Neck pain'],h:'Ayurvedic therapies that work on the stiffness and help bring back flexibility, with clinical yoga from our naturopathy doctor so you keep moving well at home.',d:'sreejith'},
+ upper:{l:'Upper back & shoulders',t:'Upper back and shoulder pain',c:['Joint pain & inflammation','Disc prolapse','Spinal injury'],h:'Holistic care for long-standing and sudden pain alike: Ayurvedic therapies for the spine, restorative treatment after an injury, and Panchakarma when your doctor advises it.',d:'ramla'},
+ lower:{l:'Low back',t:'Low back pain that follows you everywhere',c:['Lumbar spondylitis','Disc prolapse','Lower back pain'],h:'For lumbar spondylitis we aim for relief that lasts. Your doctor combines Ayurvedic spine therapies with Panchakarma, diet and gentle yoga, and adjusts the plan as you improve.',d:'ramla'},
+ knee:{l:'Knees & legs',t:'Knees that make every step hard',c:['Osteoarthritis','Rheumatoid arthritis','Sports injuries'],h:'For osteoarthritis we work on the pain and stiffness so you move more freely; for rheumatoid arthritis, on calming the inflammation. Therapies are chosen after your pulse diagnosis and can include Panchakarma and rejuvenation.',d:'sreejith'},
+ joints:{l:'Joints',t:'Joints that ache and swell',c:['Rheumatoid arthritis','Osteoporosis','Inflammation'],h:'Our specialised joint treatment supports joint health and bone strength, with holistic care for both chronic and sudden discomfort.',d:'ramla'},
+ skin:{l:'Skin',t:"Skin that's been struggling",c:['Psoriasis','Skin diseases','Ayurvedic beauty care'],h:'Ayurvedic treatment for psoriasis and other skin conditions, together with beauty therapies that nourish and rejuvenate the skin.',d:'theertha'},
+ belly:{l:'Stomach',t:'Digestion that never feels right',c:['Acidity','Gastritis','Fatty liver','Digestion problems'],h:'Herbal remedies and detoxifying therapies with a diet plan from your doctor, to calm the stomach and support liver and digestion.',d:'theertha'},
+ post:{l:"Women's health & after childbirth",t:'Care for women and new mothers',c:['Postnatal recovery','PCOD / PCOS','Menstrual problems','Prenatal care'],h:"Led by Dr. Ramla, MD (Ayurveda) in gynaecology, with over 25 years of clinical experience: postnatal recovery and rejuvenation, Ayurvedic care through pregnancy, and herbal and dietary therapies to balance hormones and the cycle.",d:'ramla'}
+};
+// tap zones: bone + offset (cm, +z = front). Nearest zone to the touched point wins.
+const Z=[
+ ['head','Bip01_Head',[0,8,0]],['head','Bip01_Head',[0,3,9]],['head','Bip01_Head',[0,3,-8]],['neck','Bip01_Neck',[0,0,0]],['neck','Bip01_Neck',[0,-5,7]],['neck','Bip01_Neck',[0,-3,-7]],
+ ['upper','Bip01_Spine2',[0,2,-10]],['upper','Bip01_L_UpperArm',[0,0,0]],['upper','Bip01_R_UpperArm',[0,0,0]],['upper','Bip01_Spine2',[0,4,9]],
+ ['lower','Bip01_Spine',[0,0,-11]],['lower','Bip01_Pelvis',[0,0,-11]],
+ ['belly','Bip01_Spine',[0,2,12],'m'],['post','Bip01_Spine',[0,0,12],'f'],['post','Bip01_Pelvis',[0,2,12],'f'],['belly','Bip01_Pelvis',[0,4,12],'m'],
+ ['joints','Bip01_L_Forearm',[0,0,0]],['joints','Bip01_R_Forearm',[0,0,0]],['skin','Bip01_L_Hand',[0,10,0]],['skin','Bip01_R_Hand',[0,10,0]],['joints','Bip01_L_Hand',[0,-3,0]],['joints','Bip01_R_Hand',[0,-3,0]],
+ ['knee','Bip01_L_Thigh',[0,-20,0]],['knee','Bip01_R_Thigh',[0,-20,0]],['knee','Bip01_L_Calf',[0,0,0]],['knee','Bip01_R_Calf',[0,0,0]],['knee','Bip01_L_Calf',[0,-22,0]],['knee','Bip01_R_Calf',[0,-22,0]],['joints','Bip01_L_Foot',[0,0,0]],['joints','Bip01_R_Foot',[0,0,0]]
+];
+const V={head:[.25,150,150],neck:[Math.PI*.85,145,165],upper:[Math.PI,125,210],lower:[Math.PI,100,210],knee:[.3,55,200],joints:[-.35,100,230],skin:[.4,100,230],belly:[0,100,210],post:[0,100,210]};
+const P={
+ m:{fbx:'3d/Male_Adult_03.fbx',anim:'3d/m_idle_breathe_01.fbx',px:'m004'},
+ f:{fbx:'3d/Female_Adult_09.fbx',anim:'3d/f_idle_breathe_01.fbx',px:'f009'}
+};
+const $=i=>document.getElementById(i),stage=$('stage'),card=$('card'),main=$('main'),load=$('load');
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ico='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>';
+const wa=m=>'https://wa.me/919995949465?text='+encodeURIComponent(m);
+let who='m',cur='';
+
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+stage.prepend(renderer.domElement);
+const scene=new THREE.Scene();
+scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),0.04).texture;
+const camera=new THREE.PerspectiveCamera(28,1,1,5000);
+scene.add(new THREE.HemisphereLight(0xfff1e0,0x6b3a2a,0.55));
+const key=new THREE.DirectionalLight(0xfff0dc,2.2);key.position.set(120,260,220);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-120,right:120,top:220,bottom:-20,near:10,far:800});key.shadow.radius=6;key.shadow.bias=-0.0008;
+scene.add(key);
+const rim=new THREE.DirectionalLight(0xffa36b,1.6);rim.position.set(-220,200,-200);scene.add(rim);
+const fill=new THREE.DirectionalLight(0xffffff,.5);fill.position.set(-200,120,200);scene.add(fill);
+const ground=new THREE.Mesh(new THREE.CircleGeometry(160,48),new THREE.ShadowMaterial({opacity:.22}));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+const pivot=new THREE.Group();scene.add(pivot);
+
+const man=new THREE.LoadingManager();
+man.addHandler(/\.tga$/i,{setPath(){return this},load:()=>new THREE.Texture()});
+const fbx=new FBXLoader(man),tex=new THREE.TextureLoader();
+const cache={};let model=null,mixer=null;
+function tx(u,srgb){const t=tex.load(u);if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t}
+async function loadFBX(u){const m=await import('./'+u+'.js');const bin=atob(m.default);const buf=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)buf[i]=bin.charCodeAt(i);return fbx.parse(buf.buffer,'3d/')}
+async function getFigure(w){
+ if(cache[w])return cache[w];
+ const p=P[w];
+ const [obj,an]=await Promise.all([loadFBX(p.fbx),loadFBX(p.anim)]);
+ const mats={};
+ const mk=name=>{
+  if(mats[name])return mats[name];
+  let m;
+  if(/opacity/.test(name))m=new THREE.MeshStandardMaterial({map:tx(`3d/${p.px}_opacity_color.png`,true),alphaTest:.45,side:THREE.DoubleSide,roughness:.7,metalness:0});
+  else{const part=/head/.test(name)?'head':'body';m=new THREE.MeshStandardMaterial({map:tx(`3d/${p.px}_${part}_color.jpg`,true),normalMap:tx(`3d/${p.px}_${part}_normal.jpg`,false),roughness:part==='head'?.55:.78,metalness:0,envMapIntensity:.6})}
+  return mats[name]=m;
+ };
+ const meshes=[];
+ obj.traverse(c=>{if(c.isMesh){c.castShadow=true;c.frustumCulled=false;c.material=Array.isArray(c.material)?c.material.map(m=>mk(m.name)):mk(c.material.name);meshes.push(c)}});
+ const mx=new THREE.AnimationMixer(obj);
+ const clip=an.animations[0];clip.tracks=clip.tracks.filter(t=>!/MotionExtractionHelper|Bip01\.position/.test(t.name));
+ mx.clipAction(clip).play();
+ return cache[w]={obj,mx,meshes};
+}
+let yaw=0,yawT=0,drag=null,auto=true,camY=92,camYT=92,camD=430,camDT=430,t0=performance.now();
+function baseD(){const a=camera.aspect||1;const d=200/2/Math.tan(THREE.MathUtils.degToRad(camera.fov/2));return a<.7?d*1.12*(.7/Math.max(a,.45)):d*1.02}
+function setView(k){
+ if(!k){yawT=0;camYT=92;camDT=baseD();auto=true;t0=performance.now();return}
+ auto=false;const s=V[k];
+ let y=s[0];while(y-yaw>Math.PI)y-=2*Math.PI;while(y-yaw<-Math.PI)y+=2*Math.PI;yawT=y;camYT=s[1];camDT=Math.min(s[2]*1.15,baseD());
+}
+function size(){const r=stage.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/Math.max(r.height,1);camera.updateProjectionMatrix();if(!cur)camDT=baseD()}
+new ResizeObserver(size).observe(stage);size();camD=camDT;
+
+function close(){cur='';card.classList.remove('on');main.classList.remove('has');setView(null)}
+function open(k){
+ const o=A[k];const d=D[o.d];cur=k;setView(k);main.classList.add('has');
+ card.innerHTML=`<button class="x" id="x" aria-label="Close">×</button><p class="k">${o.l}</p><h2>${o.t}</h2><div class="cond">${o.c.map(c=>`<span>${c}</span>`).join('')}</div>
+ <div class="how"><p>${o.h}</p></div>
+ <div class="row"><div class="doc"><img src="${d.i}" alt=""><div><b>${d.n}</b><small>${d.r}</small></div></div>
+ <a class="wa" target="_blank" rel="noopener" href="${wa('Hello Kottarathil, I would like to book a consultation for '+o.l.toLowerCase()+' ('+o.c[0]+').')}">${ico}Book with ${d.s}</a></div>`;
+ card.scrollTop=0;card.classList.add('on');
+}
+async function show(w){
+ load.classList.remove('done');load.textContent='Preparing the 3D view…';
+ try{
+  const f=await getFigure(w);if(w!==who)return;
+  if(model)pivot.remove(model);model=f.obj;mixer=f.mx;pivot.add(model);
+  load.classList.add('done');
+ }catch(e){load.textContent='The 3D view could not load on this device.';console.error(e)}
+}
+const clock=new THREE.Clock();
+function frame(){
+ const dt=Math.min(clock.getDelta(),.05);
+ if(mixer&&!rm)mixer.update(dt);
+ if(auto&&!drag&&!rm)yawT=Math.sin((performance.now()-t0)/5200)*.55;
+ yaw+=(yawT-yaw)*Math.min(1,dt*3.2);pivot.rotation.y=yaw;
+ camY+=(camYT-camY)*Math.min(1,dt*2.6);camD+=(camDT-camD)*Math.min(1,dt*2.6);
+ camera.position.set(0,camY+8,camD);camera.lookAt(0,camY,0);
+ renderer.render(scene,camera);
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// touch the body
+const ray=new THREE.Raycaster(),ndc=new THREE.Vector2(),wp=new THREE.Vector3(),off=new THREE.Vector3(),up=new THREE.Vector3(0,1,0);
+function zoneAt(cx,cy){
+ if(!model)return null;
+ const r=renderer.domElement.getBoundingClientRect();
+ ndc.set((cx-r.left)/r.width*2-1,-((cy-r.top)/r.height)*2+1);
+ ray.setFromCamera(ndc,camera);
+ const hit=ray.intersectObjects(cache[who].meshes,false)[0];if(!hit)return null;
+ let best=null,bd=1e9;
+ for(const [a,b,o,g] of Z){
+  if(g&&g!==who)continue;const bone=model.getObjectByName(b);if(!bone)continue;
+  bone.getWorldPosition(wp);off.set(o[0],o[1],o[2]).applyAxisAngle(up,yaw);wp.add(off);
+  const dd=wp.distanceTo(hit.point);if(dd<bd){bd=dd;best=a}
+ }
+ return best;
+}
+function ripple(cx,cy){const r=stage.getBoundingClientRect();const e=document.createElement('span');e.className='ripple';e.style.left=(cx-r.left)+'px';e.style.top=(cy-r.top)+'px';stage.append(e);setTimeout(()=>e.remove(),950)}
+stage.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,y0:yawT,moved:false}});
+addEventListener('pointermove',e=>{if(!drag)return;if(Math.abs(e.clientX-drag.x)>8)drag.moved=true;if(drag.moved){auto=false;yawT=drag.y0+(e.clientX-drag.x)*.008}});
+addEventListener('pointerup',e=>{
+ if(!drag)return;const d=drag;drag=null;if(d.moved)return;
+ if(!stage.contains(e.target))return;
+ const k=zoneAt(e.clientX,e.clientY);
+ if(k){ripple(e.clientX,e.clientY);open(k)}else if(cur)close();
+});
+addEventListener('pointercancel',()=>{drag=null});
+card.addEventListener('click',e=>{if(e.target.closest('#x'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.querySelectorAll('.who button').forEach(b=>b.addEventListener('click',()=>{
+ const w=b.dataset.who;if(w===who)return;who=w;
+ document.querySelectorAll('.who button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ close();show(w);
+}));
+show('m');
+setTimeout(()=>getFigure('f').catch(()=>{}),4000);
+</script>
+</body>
+</html>

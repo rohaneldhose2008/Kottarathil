@@ -1,0 +1,3 @@
+kizhi.jpg | Charanjeet Dhiman | https://unsplash.com/photos/YeekhTXpTgY | Unsplash License
+dr-*.jpg, logo | Kottarathil Ayurvedic's own website (client's material)
+3d/Male_Adult_03, 3d/Female_Adult_09, idle animations | Microsoft Rocketbox avatar library | https://github.com/microsoft/Microsoft-Rocketbox | MIT License (see 3d/ROCKETBOX-LICENSE.md); textures resized to 1024 JPG/PNG
