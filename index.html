@@ -57,11 +57,17 @@ button:focus-visible,.wa:focus-visible{outline:3px solid var(--saf);outline-offs
  .has .left h1{font-size:clamp(32px,min(4vw,6.5vh),64px)}
  .has .who{display:none}
 }
+.wm{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(10px,1.6vh,20px);z-index:5;font:600 12px/1 Outfit,sans-serif;letter-spacing:.22em;color:#2b120d;opacity:.55;pointer-events:none}
+.wm b{font-weight:700;color:#9e1219}
+.wmbig{position:fixed;inset:0;z-index:0;display:grid;place-items:center;pointer-events:none;overflow:hidden}
+.wmbig span{transform:rotate(-24deg);font:700 clamp(48px,9vw,150px)/1 Outfit,sans-serif;letter-spacing:.12em;color:#9e1219;opacity:.035;white-space:nowrap}
+main{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
+<div class="wmbig" aria-hidden="true"><span>EBENORA CREATIONS</span></div>
 <main id="main">
   <div class="left">
     <a class="logo" href="#"><img src="img/logo.png" alt="Kottarathil Ayurvedic Retreat Centre"></a>
@@ -74,6 +80,7 @@ button:focus-visible,.wa:focus-visible{outline:3px solid var(--saf);outline-offs
   <div class="stage" id="stage"><div class="load" id="load">Preparing the 3D view…</div></div>
 </main>
 <section class="card" id="card" aria-live="polite"></section>
+<p class="wm">CONCEPT BY <b>EBENORA CREATIONS</b></p>
 
 <script type="module">
 import * as THREE from 'three';
