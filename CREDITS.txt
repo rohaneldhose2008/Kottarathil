@@ -1,3 +1,7 @@
-kizhi.jpg | Charanjeet Dhiman | https://unsplash.com/photos/YeekhTXpTgY | Unsplash License
+appachan.jpg | Neil de Souza | https://unsplash.com/photos/wTzThSzO2_s | Unsplash License
+ammachi.jpg | Tanmay Abhay Mahajan | https://unsplash.com/photos/4eTVOjSNHFY | Unsplash License
 dr-*.jpg, logo | Kottarathil Ayurvedic's own website (client's material)
 3d/Male_Adult_03, 3d/Female_Adult_09, idle animations | Microsoft Rocketbox avatar library | https://github.com/microsoft/Microsoft-Rocketbox | MIT License (see 3d/ROCKETBOX-LICENSE.md); textures resized to 1024 JPG/PNG
+backwater-houseboat.jpg | Jayanth Muppaneni | https://unsplash.com/photos/qS3rD_eYfJY | Unsplash License
+backwater-aerial.jpg | Swastik Arora | https://unsplash.com/photos/h-PHS1XHC0I | Unsplash License
+dr-*-tall.jpg | portraits from Kottarathil Ayurvedic's own Our Team page (client material)
