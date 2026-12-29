@@ -622,6 +622,21 @@ html{-webkit-text-size-adjust:100%}
  .wv{width:230vw;height:auto;aspect-ratio:1440/170;will-change:transform}
  .wv text{font-size:28px;letter-spacing:.12em}
 }
+
+/* ===== real photos ===== */
+.inside{padding-top:clamp(30px,5vh,60px)}
+.in-top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(26px,4vh,44px)}
+.in-top .inl{font-size:16px}
+.hgal{display:grid;grid-template-columns:1.05fr 1fr 1fr;grid-template-rows:repeat(2,clamp(200px,26vh,300px));gap:14px}
+.hgal button,.gal button{border:0;padding:0;border-radius:22px;overflow:hidden;cursor:zoom-in;background:#f4ebe3;position:relative}
+.hgal button:first-child{grid-row:span 2}
+.hgal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.16,.8,.2,1)}
+.hgal button:hover img{transform:scale(1.04)}
+.gal.g3{grid-template-columns:repeat(3,1fr)}
+.gal.g3 button:nth-child(1){grid-column:span 1;grid-row:span 2}
+.vimg{display:block;width:calc(100% + 2*clamp(26px,3vw,44px));max-width:none;margin:calc(-1*clamp(26px,3vw,44px)) calc(-1*clamp(26px,3vw,44px)) 22px;aspect-ratio:16/10;object-fit:cover;object-position:center 40%;border-radius:28px 28px 0 0}
+@media(max-width:899px){.hgal{grid-template-columns:1fr 1fr;grid-template-rows:clamp(300px,52vw,420px) repeat(2,clamp(150px,30vw,230px))}.hgal button:first-child{grid-row:auto;grid-column:span 2}}
+@media(max-width:599px){.hgal{gap:10px;grid-template-rows:118vw repeat(2,40vw)}.hgal button{border-radius:16px}.gal.g3{grid-template-columns:1fr 1fr}.gal.g3 button:nth-child(1){grid-column:span 2;grid-row:span 1}.vimg{width:calc(100% + 44px);margin:-22px -22px 18px;border-radius:22px 22px 0 0}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
@@ -695,6 +710,17 @@ html{-webkit-text-size-adjust:100%}
     <div class="dosha" data-r style="--d:.2s"><b>Kapha</b><span>earth and structure</span></div>
    </div>
   </div>
+ </div>
+</section>
+
+<section class="sec inside" id="s-inside" aria-labelledby="in-h">
+ <div class="wrap">
+  <div class="in-top">
+   <div><p class="eyebrow" data-r>Inside Kottarathil</p>
+   <h2 class="h2" id="in-h" data-r><span class="ln"><span>Our centre,</span></span><span class="ln"><span style="--d:.1s"><i>as it is.</i></span></span></h2></div>
+   <a class="inl" href="#/retreat" data-r>See all photos →</a>
+  </div>
+  <div class="hgal" data-r><button data-hg="0" aria-label="The front of Kottarathil Ayurvedic Retreat Centre in Kattanam"><img src="img/real/kottarathil-front.jpg" alt="The front of Kottarathil Ayurvedic Retreat Centre in Kattanam" loading="lazy"></button><button data-hg="1" aria-label="Treatment room with a wooden droni table and a hanging dhara pot"><img src="img/real/kottarathil-dhara-1.jpg" alt="Treatment room with a wooden droni table and a hanging dhara pot" loading="lazy"></button><button data-hg="2" aria-label="Treatment room with a carved wooden droni table"><img src="img/real/kottarathil-room-1.jpg" alt="Treatment room with a carved wooden droni table" loading="lazy"></button><button data-hg="3" aria-label="A wooden droni table ready for therapy"><img src="img/real/kottarathil-droni-tall.jpg" alt="A wooden droni table ready for therapy" loading="lazy"></button><button data-hg="4" aria-label="Treatment room with a droni table and step"><img src="img/real/kottarathil-room-3.jpg" alt="Treatment room with a droni table and step" loading="lazy"></button></div>
  </div>
 </section>
 
@@ -818,6 +844,7 @@ html{-webkit-text-size-adjust:100%}
    </ul>
   </div>
   <div class="visit" data-r>
+   <img class="vimg" src="img/real/kottarathil-front.jpg" alt="The front of Kottarathil Ayurvedic Retreat Centre in Kattanam" loading="lazy">
    <p class="eyebrow">Plan your visit</p>
    <p class="hrs">Kattanam, Alappuzha<br><b>Book ahead on WhatsApp</b></p>
    <div class="row2"><a class="btn mag" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kottarathil%20Ayurvedic%20Retreat%20Centre&amp;destination_place_id=ChIJW3pjRwAbBjsRmqCIaQK6dJw">Get directions ↗</a><a class="ask" target="_blank" rel="noopener" href="https://wa.me/919995949465?text=Hello%20Kottarathil%2C%20I%20would%20like%20to%20book%20a%20visit.">Book on WhatsApp</a></div>
@@ -1141,16 +1168,17 @@ function doctorsPage(){
  page.innerHTML=`<article class="wrap pg-in"><a class="back" href="#/">← Home</a>
  <div class="pg-h"><h1>Our <i>doctors.</i></h1><p class="lede">Three doctors, one approach: read the pulse first, then plan care that fits the person in front of them.</p></div>
  <div class="dbig">${['ramla','theertha','sreejith'].map(id=>docCard(id,true)).join('')}</div></article>`;arm(page)}
-const GAL=[['img/backwater-aerial.jpg','The backwaters near Alappuzha'],['img/backwater-houseboat.jpg','Houseboats on Vembanad, a short drive away']];
+const GAL=[["img/real/kottarathil-front.jpg", "The front of Kottarathil Ayurvedic Retreat Centre in Kattanam"], ["img/real/kottarathil-dhara-1.jpg", "Treatment room with a wooden droni table and a hanging dhara pot"], ["img/real/kottarathil-room-1.jpg", "Treatment room with a carved wooden droni table"], ["img/real/kottarathil-droni-tall.jpg", "A wooden droni table ready for therapy"], ["img/real/kottarathil-room-3.jpg", "Treatment room with a droni table and step"], ["img/real/kottarathil-dhara-2.jpg", "Dhara pot hanging above a droni table"], ["img/real/kottarathil-room-2.jpg", "Droni table in a treatment room"], ["img/real/kottarathil-room-2-tall.jpg", "Droni table, seen from the side"], ["img/real/kottarathil-room-4.jpg", "Treatment room at Kottarathil"], ["img/real/kottarathil-room-5.jpg", "Treatment room, seen from the door"], ["img/backwater-aerial.jpg", "The backwaters near Alappuzha"], ["img/backwater-houseboat.jpg", "Houseboats on Vembanad, a short drive away"]];
 function retreatPage(){
  document.title=SEO.retreat;
  page.innerHTML=`<article class="wrap pg-in"><a class="back" href="#/">← Home</a>
  <div class="pg-h"><h1>For a <i>palatial</i> experience.</h1><p class="lede">Kottarathil sits in Kattanam, ten minutes from Kayamkulam railway station and transport bus stand, in the heart of Alappuzha district.</p></div>
  <figure class="cp-fig" style="aspect-ratio:21/9;border-radius:30px" data-r><img data-px=".1" src="img/backwater-houseboat.jpg" alt="Houseboat on the Kerala backwaters near Alappuzha" style="inset:-10% 0;height:120%"></figure>
  <h2 class="sub" data-r>Treatment rooms</h2>
- <div class="rooms one"><div class="ph" data-r><span class="tag">Photos to come</span><h4>Personalised, highly equipped and hygienic</h4><p>Our treatment rooms are prepared for each therapy, including rooms set up for postnatal care.</p></div></div>
+ <p class="lede" data-r style="margin-top:-6px">Personalised, highly equipped and hygienic rooms, each prepared for the therapy your doctor chooses.</p>
+ <div class="gal" data-r>${GAL.slice(1,10).map((g,i)=>`<button data-g="${i+1}" aria-label="${g[1]}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"></button>`).join('')}</div>
  <h2 class="sub" data-r>Gallery</h2>
- <div class="gal" data-r>${GAL.map((g,i)=>`<button data-g="${i}"><img src="${g[0]}" alt="${g[1]}" loading="lazy"></button>`).join('')}${'<div class="phb">Kottarathil\'s own photo</div>'.repeat(4)}</div>
+ <div class="gal g3" data-r>${[0,10,11].map(i=>`<button data-g="${i}" aria-label="${GAL[i][1]}"><img src="${GAL[i][0]}" alt="${GAL[i][1]}" loading="lazy"></button>`).join('')}</div>
  <h2 class="sub" data-r>Nearby</h2>
  <div class="dest">${[['Azheekal Beach','A quiet beach for long walks and the sunset.'],['Krishnapuram Palace','Kerala architecture and murals from the royal past.'],['Alappuzha','Backwaters, boat races and houseboats.'],['Palaruvi Waterfalls','A forest waterfall for a peaceful day out.'],['Kayamkulam','Railway station and bus stand, 10 minutes away.']].map((d,i)=>`<div data-r style="--d:${i*.06}s"><b>${d[0]}</b><span>${d[1]}</span></div>`).join('')}</div>
  <div style="height:80px"></div></article>`;
@@ -1161,6 +1189,7 @@ const lb=$('lb'),lbi=$('lbimg'),lbc=$('lbc');let gi=0;
 function lbShow(i){gi=(i+GAL.length)%GAL.length;lbi.src=GAL[gi][0];lbi.alt=GAL[gi][1];lbc.textContent=GAL[gi][1];lb.classList.add('on');lenis&&lenis.stop()}
 function lbClose(){lb.classList.remove('on');lenis&&lenis.start()}
 page.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)lbShow(+b.dataset.g)});
+document.getElementById('s-inside').addEventListener('click',e=>{const b=e.target.closest('[data-hg]');if(b)lbShow(+b.dataset.hg)});
 $('lbx').onclick=lbClose;$('lbp').onclick=()=>lbShow(gi-1);$('lbn').onclick=()=>lbShow(gi+1);
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbShow(gi-1);if(e.key==='ArrowRight')lbShow(gi+1)});
 let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)lbShow(gi+(dx<0?1:-1))});
